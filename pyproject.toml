@@ -1,0 +1,25 @@
+[project]
+name = "ceclbench"
+version = "0.1.0"
+description = "A benchmark for loan-loss reserve methods"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "pandas<4",
+    "numpy",
+    "pyarrow",
+    "scikit-learn",
+    "lightgbm",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
